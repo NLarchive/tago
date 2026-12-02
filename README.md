@@ -378,7 +378,7 @@ MIT (see `LICENSE`).
 
 ## About NLarchive
 
-Built by **Nicolás Larenas** at [NLarchive SpA](https://www.nlarchive.com/) (Santiago, Chile).
+Built by **Nicolás Larenas** at [NLarchive SpA](https://www.nlarchive.cl/) (Santiago, Chile).
 We design custom web software, integrations, and grounded AI pilots for businesses:
 [AI & Automation Services](https://www.nlarchive.com/servicios/inteligencia-artificial/) · [Projects](https://www.nlarchive.com/proyectos/).
 
