@@ -4,11 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tago"
-version = "3.8.0"
+version = "3.8.4"
 description = "TAGO (T4 Agent Graph Orchestrator): a sandboxed, evidence-graded evaluation lab for tool-using LLM agents on ten fictional enterprise workflows."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
+authors = [{ name = "Nicolas Iván Larenas Bustamante (NLarchive SpA)" }]
+maintainers = [{ name = "Nicolas Iván Larenas Bustamante (NLarchive SpA)" }]
 dependencies = ["pydantic>=2.10,<3", "requests>=2.31,<3"]
 
 [project.optional-dependencies]

@@ -220,7 +220,7 @@ class V38RegressionTests(unittest.TestCase):
         self.assertIn('ticket_read', state['step_schemas'][0]); self.assertIn('retrieve', state['step_schemas'][1])
         self.assertIn('_final_grounded_step', state['step_schemas'][-1])
     def test_real_v381_colab_envelope_failures_are_undecodable(self):
-        # Raw outputs from results/v38-colab (T4, qwen2.5:7b): calls 5, 9, 11 and 18 of the golden run.
+        # Raw outputs from results/v38_1_colab_t4_qwen2.5-7b (T4, qwen2.5:7b): calls 5, 9, 11 and 18 of the golden run.
         e01_finish_as_tool = {'kind': 'tool', 'tool': None, 'findings': [{'key': 'refund_cents', 'value': 9000, 'source_ids': ['obs-1']}],
                               'citations': [{'source_id': 'obs-1', 'quote': '{"refund_cents":9000}'}], 'summary': 's'}
         e03_empty_tool = {'kind': 'tool', 'tool': None}

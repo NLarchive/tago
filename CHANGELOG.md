@@ -3,6 +3,8 @@
 Measured results for each version are in [`results/`](results/); the analysis is in [`docs/v38_review.md`](docs/v38_review.md).
 
 ## Unreleased
+- Versions standardized: `__version__` and `pyproject.toml` now match the changelog (`3.8.4`, prompt `v38.4`); `tests/test_versions.py` keeps them in step. Colab file labels such as `v38_5`/`v38_6` were exports of this same code, not new versions.
+- `docs/PROJECT_SPEC.md` (auto-generated map of the v3.7 code) is no longer published; `docs/` keeps only what validates the version-to-version improvements.
 - Run F measured with the campaign: ablation ladder 0/3, 0/3, 2/3, 3/3; other models and thinking models in `results/v38_4_campaign_colab_t4/`.
 - Notebook section 11.6 and `run_campaign()`: ablation ladder, different-family auditor, local and thinking models in one Colab run (`TAGO_RUN_CAMPAIGN`, `TAGO_CAMPAIGN_*`). Run folders now record `grounded_quotes` and the per-backend `think` setting.
 

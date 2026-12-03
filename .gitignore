@@ -1,13 +1,48 @@
+# Python
 __pycache__/
-*.pyc
-.pytest_cache/
+*.py[cod]
 *.egg-info/
 build/
 dist/
 .venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Notebooks and editors
 .ipynb_checkpoints/
-.legacy/
-tago_v38_runs/
-tago_v37_runs/
-*.zip
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets and local settings
 .env
+.env.*
+
+# Raw Colab downloads: the curated copies live under results/<run>/ (see results/README.md)
+results/v38-colab/
+tago_v37_runs/
+tago_v38_runs/
+*.zip
+
+# Local scratch and personal files (never part of the project)
+data/
+.legacy/
+.trash/
+"Claude outputs/"
+*.tgz
+*.tar.gz
+
+# Tooling caches and logs
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage.*
+*.log
+*.swp
+*.egg
+.claude/
+.vscode-test/

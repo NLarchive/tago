@@ -1,6 +1,6 @@
 # TAGO v3.7 review and v3.8 plan
 
-*Review date: 2026-11-23. Sources: `tago_v37_agent_graph_lab.ipynb` / `.py` (132 cells, about 2,060 lines), `PROJECT_SPEC.md`, the legacy notebooks v3.1–v3.6, and the only real run artifact, `results/v37_colab_t4_qwen2.5-7b/` (Colab T4, qwen2.5:7b).*
+*Review date: 2026-11-23. Sources: `tago_v37_agent_graph_lab.ipynb` / `.py` (132 cells, about 2,060 lines), `PROJECT_SPEC.md` (an auto-generated project map, archived outside the repository), the legacy notebooks v3.1–v3.6, and the only real run artifact, `results/v37_colab_t4_qwen2.5-7b/` (Colab T4, qwen2.5:7b).*
 
 ## 1. What the project is
 
@@ -67,7 +67,7 @@ The raw model requests, from `model_calls.json`:
 | I-15 | Medium | Generator, auditor and worker share one model, so their errors are correlated | Documented. The matrix allows a different auditor model (task V39-03) |
 | I-16 | Low | OpenAI `strict` structured outputs not used, so API schema adherence is not grammar-guaranteed | Documented; outputs are validated locally (task V39-04) |
 | I-17 | Low | No human-approval resume path; `PENDING_APPROVAL` is terminal | Documented limitation (task V39-05) |
-| I-18 | Low | `PROJECT_SPEC.md` suggests exposing functions over HTTP | Not adopted. A CLI gateway (`python -m tago`) fits an evaluation lab better |
+| I-18 | Low | `PROJECT_SPEC.md` (an auto-generated project map, archived outside the repository) suggests exposing functions over HTTP | Not adopted. A CLI gateway (`python -m tago`) fits an evaluation lab better |
 
 ## 5. Verification of the v3.8 changes (done here, offline)
 

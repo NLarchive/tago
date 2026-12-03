@@ -13,3 +13,5 @@ Generator and orchestrator are `qwen2.5:7b` unless the row says otherwise.
 
 Folder names have the random run id removed; `campaign_summary.json` is unchanged and still shows the Colab paths.
 The repeat of the main run is in `../v38_4_repeat_colab_t4_qwen2.5-7b/`. Interpretation: `docs/v38_review.md`, section 10.
+
+The notebook as it ran in Colab, with its outputs, is `colab_executed_notebook.ipynb` in this folder.

@@ -374,12 +374,16 @@ v3.1–v3.3: indexed framework and client-agent labs · v3.4–v3.6: agent graph
 
 ## License
 
-MIT (see `LICENSE`).
+MIT, Copyright (c) 2026 NLarchive SpA (see `LICENSE`).
+
+## Author
+
+**Nicolas Iván Larenas Bustamante (NLarchive SpA)**: author and maintainer.
 
 ## About NLarchive
 
 Built by **Nicolás Larenas** at [NLarchive SpA](https://www.nlarchive.cl/) (Santiago, Chile).
 We design custom web software, integrations, and grounded AI pilots for businesses:
-[AI & Automation Services](https://www.nlarchive.com/servicios/inteligencia-artificial/) · [Projects](https://www.nlarchive.com/proyectos/).
+[AI & Automation Services](https://www.nlarchive.cl/servicios/inteligencia-artificial/) · [Projects](https://www.nlarchive.cl/proyectos/).
 
 <!-- TAGO-DECISIONS-CONFIRMED -->
